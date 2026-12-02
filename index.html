@@ -3,290 +3,608 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aryan – Game Developer Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg-main: #0D1117;
-      --bg-alt: #161B22;
-      --bg-tertiary: #1F2933;
-      --text-primary: #C9D1D9;
-      --text-secondary: #8B949E;
-      --accent: #58A6FF;
-      --highlight: #79C0FF;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: 'Space Grotesk', sans-serif;
-      background-color: var(--bg-main);
-      color: var(--text-primary);
-      scroll-behavior: smooth;
-    }
-
-    nav {
-      background-color: var(--bg-alt);
-      padding: 1rem 2rem;
-      text-align: center;
-      border-bottom: 1px solid #30363D;
-    }
-
-    nav h1 {
-      margin: 0;
-      color: var(--accent);
-      font-size: 1.3rem;
-    }
-
-    header {
-      padding: 4rem 2rem 3rem;
-      max-width: 800px;
-      margin: auto;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 2.5rem;
-      margin: 0 0 1rem;
-      color: var(--accent);
-    }
-
-    .roles {
-      margin-top: 1rem;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.5rem;
-    }
-
-    .role-tag {
-    background-color: var(--bg-alt);
-    color: var(--accent);
-    border: 1px solid #30363D;
-    padding: 0.4rem 0.9rem;
-    border-radius: 1rem;
-    font-size: 0.9rem;
-    font-weight: 600;
-    pointer-events: none; 
-    }
-
-    .role-tag:hover {
-    background-color: var(--bg-alt); 
-    color: var(--accent);
-    }
-
-    section {
-      padding: 3rem 2rem;
-      max-width: 800px;
-      margin: auto;
-    }
-
-    section:nth-of-type(odd) {
-      background-color: var(--bg-alt);
-    }
-
-    section:nth-of-type(even) {
-      background-color: var(--bg-tertiary);
-    }
-
-    section h2 {
-      color: var(--highlight);
-      border-bottom: 2px solid #30363D;
-      padding-bottom: 0.5rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .about p,
-    .skills ul {
-      font-size: 1.1rem;
-      line-height: 1.8;
-    }
-
-    .skills ul {
-      padding-left: 1.2rem;
-    }
-
-    .skills li {
-      margin-bottom: 1rem;
-    }
-
-    .download-resume {
-      display: inline-block;
-      margin-top: 1.5rem;
-      padding: 0.6rem 1.2rem;
-      background-color: var(--accent);
-      color: white;
-      border-radius: 8px;
-      font-weight: bold;
-      text-decoration: none;
-      transition: background-color 0.3s ease;
-    }
-
-    .download-resume:hover {
-      background-color: var(--highlight);
-      color: black;
-    }
-
-    .project {
-      margin-bottom: 3rem;
-      border-left: 4px solid var(--accent);
-      padding-left: 1rem;
-    }
-
-    .project h3 {
-      font-size: 1.3rem;
-      color: var(--highlight);
-    }
-
-    .project p {
-      font-size: 1rem;
-      line-height: 1.5;
-    }
-
-    .video-embed {
-      margin-top: 1rem;
-      margin-bottom: 1rem;
-    }
-
-    iframe {
-      width: 100%;
-      height: 315px;
-      border: none;
-      border-radius: 8px;
-    }
-
-    .try-button {
-      display: inline-block;
-      margin-top: 0.8rem;
-      padding: 0.5rem 1rem;
-      background-color: var(--accent);
-      color: white;
-      font-weight: 600;
-      border-radius: 6px;
-      text-decoration: none;
-      transition: background-color 0.3s ease;
-    }
-
-    .try-button:hover {
-      background-color: var(--highlight);
-      color: black;
-    }
-
-    footer {
-      padding: 3rem 2rem;
-      text-align: center;
-      font-size: 0.9rem;
-      color: var(--text-secondary);
-    }
-
-    a {
-      color: var(--accent);
-    }
-  </style>
+  <title>Aryan — Game Developer, Game Designer &amp; Shader Artist</title>
+  <meta name="description" content="Portfolio of Aryan, Game Developer &amp; Game Designer at Misha Infotech (GameGameGames). Shipped and upcoming Steam titles, custom HLSL/URP shaders, Unity systems, and multiplayer architecture." />
+  <meta property="og:title" content="Aryan — Game Developer Portfolio" />
+  <meta property="og:description" content="Steam releases (Cats and Sushi, Isle Mortalis), Unity systems, custom URP/HLSL shaders, and interactive WebGL demos." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <nav>
-    <h1>My Portfolio</h1>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <nav class="site-nav" aria-label="Primary Navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">A</span>
+        <span>Aryan</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" id="nav-toggle">
+        <span>Menu</span>
+      </button>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="./demos.html" class="nav-pill-cta">Live Demos</a></li>
+      </ul>
+    </div>
   </nav>
 
-  <header>
-    <h1>Aryan</h1>
-    <div class="roles">
-      <span class="role-tag">Game Developer</span>
-      <span class="role-tag">Shader Artist</span>
-      <span class="role-tag">Game Systems Designer</span>
-      <span class="role-tag">Technical Optimizer</span>
-      <span class="role-tag">Generative AI Enthusiast</span>
-    </div>
-  </header>
+  <main id="top">
+    <!-- Hero -->
+    <header class="hero">
+      <div class="container hero-layout">
+        <div>
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Game Developer @ Misha Infotech · GameGameGames</span>
+          </div>
 
-  <section class="about">
-    <h2>About Me</h2>
-    <p>I’m a passionate game developer who loves building immersive mechanics, crafting stunning visual effects through custom shaders, and designing intuitive systems that power unique game experiences. My work focuses on blending gameplay with technical artistry to deliver engaging and optimized experiences in Unity.</p>
-    <p>I also explore and apply generative AI tools like ChatGPT and Stable Diffusion to assist with world-building, dialogue writing, concept generation, and iterative prototyping — expanding creativity and productivity across development pipelines.</p>
-  </section>
+          <h1>Building Worlds, Systems &amp; <span class="gradient-text">Custom Shaders</span></h1>
 
-  <section class="skills">
-    <h2>Skills & Expertise</h2>
-    <ul>
-      <li><strong>Software Design Patterns</strong> – Strong understanding of software architecture and design patterns, with the ability to apply them effectively in game development.</li>
-      <li><strong>AI & Behavior Trees</strong> – Experience designing and implementing AI behaviors using behavior trees and other AI techniques.</li>
-      <li><strong>Unity & C# Development</strong> – Skilled in Unity game development, C# scripting and game mechanics implementation.</li>
-      <li><strong>2D Game Development</strong> – Proficient in creating polished and scalable 2D games.</li>
-      <li><strong>Independent & Team-Oriented Work Ethic</strong> – Self-motivated with a strong work ethic, capable of working independently and collaborating within a team.</li>
-      <li><strong>Generative AI in Games</strong> – Practical use of tools like ChatGPT and Stable Diffusion for assisting design, content, and visual development.</li>
-    </ul>
-    <a class="download-resume" href="./Resume 2025.pdf" download>Download Resume</a>
-  </section>
+          <p class="hero-lead">
+            I’m <strong>Aryan</strong> — a Unity Game Developer, Game Designer &amp; Technical Artist shipping Steam games, multiplayer experiences, and real-time HLSL/URP effects from game design and gameplay architecture to 3D art and level design.
+          </p>
 
+          <div class="roles" aria-label="Specializations">
+            <span class="role-tag">Game Developer</span>
+            <span class="role-tag">Game Designer</span>
+            <span class="role-tag">Shader Artist (HLSL / URP)</span>
+            <span class="role-tag">3D &amp; Level Designer</span>
+            <span class="role-tag">Systems Architect</span>
+            <span class="role-tag">Multiplayer (Photon Fusion 2)</span>
+          </div>
 
-<section>
-  <h2>Featured Projects – Game Samples</h2>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore Projects</a>
+            <a class="btn btn-ghost" href="./demos.html">Play Live WebGL Demos</a>
+            <a class="btn btn-secondary" href="./Resume 2026.pdf" download>Download Resume</a>
+          </div>
+        </div>
 
-  
-  <div class="project">
-    <h3>2D Platformer</h3>
-    <p>State machines for enemies and player, solid/OOP principles, and modular expansion system (skills, inventory, drops).</p>
-    <div class="video-embed">
-      <iframe src="https://www.youtube.com/embed/U3yIVLvv4TU" allowfullscreen></iframe>
-    </div>
-  </div>
- 
-  <div class="project">
-    <h3>Kitchen Rush</h3>
-    <p>Scriptable object driven systems and custom shaders. Includes dynamic rendering and post-processing.</p>
-    <div class="video-embed">
-      <iframe src="https://www.youtube.com/embed/a6ZOTk5M47g" allowfullscreen></iframe>
-    </div>
-  </div>
-  
-  <div class="project">
-    <h3>2D Dungeon Crawler</h3>
-    <p>Interactive object systems, scriptable architecture, and a JSON-based save system using Unity packages.</p>
-    <div class="video-embed">
-      <iframe src="https://www.youtube.com/embed/1WoLhLCL8E0" allowfullscreen></iframe>
-    </div>
-  </div>
-</section>
-<section>
-  <h2>Featured Projects – Core Systems</h2>
+        <aside class="hero-panel reveal" aria-label="Quick Summary">
+          <div class="stat-grid">
+            <div class="stat-card">
+              <div class="stat-value">2</div>
+              <div class="stat-label">Steam Titles (GameGameGames)</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">60 FPS</div>
+              <div class="stat-label">Multiplayer &amp; URP Optimization</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">Unity + HLSL</div>
+              <div class="stat-label">Core Engine &amp; Custom Shaders</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">2 WebGL</div>
+              <div class="stat-label">Playable Browser Demos</div>
+            </div>
+          </div>
 
-  <div class="project">
-    <h3>Advance Character Controller</h3>
-    <p>Reusable state machine for advanced 3D character movement. Features root motion, top-down/3rd/1st-person, and physics interaction.</p>
-    <div class="video-embed">
-      <iframe src="https://www.youtube.com/embed/3dtwM_pntKc" allowfullscreen></iframe>
-    </div>
-    <a class="try-button" href="https://aryan001021.itch.io/advance-character-controller" target="_blank">Try Game</a>
-  </div>
+          <div class="panel-links">
+            <a class="panel-link" href="https://github.com/Aryan001021/" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="panel-link" href="https://www.linkedin.com/in/aryan-singh-90193a24a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="panel-link" href="https://youtube.com/playlist?list=PLomX_KPKlf1rGFvfTVVhuEoPYg-iWzCqq&amp;si=RK7__zmUklGKY5vC" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a class="panel-link" href="mailto:aryanbhegal90@mail.com">Email</a>
+          </div>
+        </aside>
+      </div>
+    </header>
 
-  <div class="project">
-    <h3>Procedural Skybox</h3>
-    <p>Real-time day-night cycle, cylindrical projected cloud layers, moon rendering and stylized gradient blend.</p>
-    <div class="video-embed">
-      <iframe src="https://www.youtube.com/embed/M8VJJUeYdic" allowfullscreen></iframe>
-    </div>
-    <a class="try-button" href="https://aryan001021.itch.io/skybox-shader" target="_blank">Try Game</a>
-  </div>
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">01 / Overview</span>
+            <h2>About Me</h2>
+          </div>
+        </div>
 
-  <div class="project">
-    <h3>World Changing Shader</h3>
-    <p>Dynamic world-altering effect using stencil, displacement, and depth-aware masking with custom HLSL and URP.</p>
-    <div class="video-embed">
-      <iframe src="https://www.youtube.com/embed/TMGDfLCtDIo" allowfullscreen></iframe>
-    </div>
-    <a class="try-button" href="https://aryan001021.itch.io/world-change-effect" target="_blank">Try Game</a>
-  </div>
-</section>
+        <div class="about-grid">
+          <div class="card about-card reveal">
+            <p>
+              I’m a game developer focused on blending responsive gameplay engineering with technical artistry in <strong>Unity (C#, URP, Shader Graph, HLSL)</strong>. Currently at <strong>Misha Infotech</strong> under its game studio <strong>GameGameGames</strong>, I build commercial Steam titles across gameplay programming, 3D art, custom shaders, and level design.
+            </p>
+            <p>
+              Previously, I engineered core systems, vehicle mechanics, ocean shaders, and Photon Fusion 2 multiplayer for a 3D metaverse at MaAvatar, and built 2D platformer pipelines at All Friends Studio. I also integrate generative AI workflows for rapid concepting, world-building, and iteration.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="highlight-item">
+              <strong>End-to-End Game Shipping</strong>
+              <span>From solo-built dark fantasy RPGs to collaborative cozy management sims on Steam.</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Custom Rendering &amp; Shaders</strong>
+              <span>Procedural skyboxes, depth/stencil world transitions, ocean shaders, and URP post-processing.</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Clean Architecture &amp; AI</strong>
+              <span>SOLID C# systems, ScriptableObjects, state machines, behavior trees, and object pooling.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">02 / Portfolio</span>
+            <h2>Shipped Titles, Systems &amp; Prototypes</h2>
+            <p class="section-subtitle">Commercial Steam releases at GameGameGames alongside reusable Unity systems, custom shaders, and playable WebGL demos.</p>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="./demos.html">Open Full Demo Arcade &rarr;</a>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all">All (8)</button>
+          <button class="filter-btn" type="button" data-filter="steam">Steam Titles (2)</button>
+          <button class="filter-btn" type="button" data-filter="systems">Core Systems &amp; Shaders (3)</button>
+          <button class="filter-btn" type="button" data-filter="samples">Course Builds (3)</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Steam 1: Isle Mortalis -->
+          <article class="project-card project-card--steam reveal" data-category="steam">
+            <div class="project-media">
+              <img
+                src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367720/ab12edf1c1442c779473a13b35d8087254630f90/header.jpg?t=1796031701"
+                alt="Isle Mortalis Steam header artwork"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>GameGameGames · Misha Infotech</span>
+                <span class="status-pill badge-released">Steam · Published</span>
+              </div>
+              <h3>Isle Mortalis</h3>
+              <div class="project-role">
+                <strong>My Role:</strong> Solo End-to-End <span>(Game Design, Shaders, 3D/Visual Art, Programming, Level Design &amp; Steam Page)</span>
+              </div>
+              <p class="project-desc">
+                Take the holy crown from the Undead King and win back your freedom. Explore a forsaken island prison and uncover its secrets in this dark fantasy turn-based RPG.
+              </p>
+              <div class="chip-row">
+                <span class="chip">Solo Dev</span>
+                <span class="chip">Unity &amp; C#</span>
+                <span class="chip">Custom Shaders</span>
+                <span class="chip">Turn-Based RPG</span>
+                <span class="chip">Level Design</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-primary btn-sm" href="https://store.steampowered.com/app/5367720/Isle_Mortalis/" target="_blank" rel="noopener noreferrer">View on Steam</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Steam 2: Cats and Sushi -->
+          <article class="project-card project-card--steam reveal" data-category="steam">
+            <div class="project-media">
+              <img
+                src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/e6efa72f6c9a107c5c4eaad1e85661ee9b9275f0/header.jpg?t=1789648115"
+                alt="Cats and Sushi Steam header artwork"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>GameGameGames · Misha Infotech</span>
+                <span class="status-pill badge-released">Released Sep 2026 · Steam</span>
+              </div>
+              <h3>Cats and Sushi</h3>
+              <div class="project-role">
+                <strong>My Role:</strong> Programming, 3D Art &amp; Level Design
+              </div>
+              <p class="project-desc">
+                Run a cozy sushi restaurant for adorable cats. Stock up ingredients, prepare dishes requested by customers, earn tips, and unlock new recipes.
+              </p>
+              <div class="chip-row">
+                <span class="chip">Shipped on Steam</span>
+                <span class="chip">C# Gameplay</span>
+                <span class="chip">3D Art</span>
+                <span class="chip">Level Design</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-primary btn-sm" href="https://store.steampowered.com/app/4609190/Cats_and_Sushi/" target="_blank" rel="noopener noreferrer">View on Steam</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- System 1: Advance Character Controller -->
+          <article class="project-card reveal" data-category="systems">
+            <div class="project-media">
+              <span class="media-badge badge-webgl">Playable WebGL Demo</span>
+              <button class="video-facade" type="button" data-youtube-id="3dtwM_pntKc" aria-label="Play Advance Character Controller showcase video">
+                <img src="https://i.ytimg.com/vi/3dtwM_pntKc/hqdefault.jpg" alt="Advance Character Controller video thumbnail" loading="lazy" />
+                <span class="video-play-btn" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Core System</span>
+                <span>Unity 3D · C#</span>
+              </div>
+              <h3>Advance Character Controller</h3>
+              <p class="project-desc">
+                Reusable hierarchical state machine for 3D character locomotion (idle, walk, run, sprint, stop) supporting root motion, physics interaction, and top-down / third-person / first-person cameras.
+              </p>
+              <div class="chip-row">
+                <span class="chip">State Machine</span>
+                <span class="chip">Root Motion</span>
+                <span class="chip">3 Camera Modes</span>
+                <span class="chip">Physics-Aware</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  class="btn btn-primary btn-sm"
+                  type="button"
+                  data-demo-title="Advance Character Controller"
+                  data-demo-url="./demos/character-controller/index.html"
+                  data-demo-youtube="3dtwM_pntKc"
+                  data-demo-itch="https://aryan001021.itch.io/advance-character-controller"
+                >
+                  Play Live Demo
+                </button>
+                <a class="btn btn-secondary btn-sm" href="https://aryan001021.itch.io/advance-character-controller" target="_blank" rel="noopener noreferrer">itch.io Page</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- System 2: Procedural Skybox -->
+          <article class="project-card reveal" data-category="systems">
+            <div class="project-media">
+              <span class="media-badge badge-webgl">Playable WebGL Demo</span>
+              <button class="video-facade" type="button" data-youtube-id="M8VJJUeYdic" aria-label="Play Procedural Skybox showcase video">
+                <img src="https://i.ytimg.com/vi/M8VJJUeYdic/hqdefault.jpg" alt="Procedural Skybox video thumbnail" loading="lazy" />
+                <span class="video-play-btn" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Technical Art · Shader</span>
+                <span>Unity URP · HLSL</span>
+              </div>
+              <h3>Procedural Skybox</h3>
+              <p class="project-desc">
+                Real-time day-night cycle shader featuring dynamic sun and moon rendering, cylindrical projected layered RGB cloud bands, and stylized sky gradient blending across day phases.
+              </p>
+              <div class="chip-row">
+                <span class="chip">Shader Graph</span>
+                <span class="chip">HLSL</span>
+                <span class="chip">Day-Night Cycle</span>
+                <span class="chip">URP</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  class="btn btn-primary btn-sm"
+                  type="button"
+                  data-demo-title="Procedural Skybox"
+                  data-demo-url="./demos/procedural-skybox/index.html"
+                  data-demo-youtube="M8VJJUeYdic"
+                  data-demo-itch="https://aryan001021.itch.io/skybox-shader"
+                >
+                  Play Live Demo
+                </button>
+                <a class="btn btn-secondary btn-sm" href="https://aryan001021.itch.io/skybox-shader" target="_blank" rel="noopener noreferrer">itch.io Page</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- System 3: World Changing Shader -->
+          <article class="project-card reveal" data-category="systems">
+            <div class="project-media">
+              <span class="media-badge badge-sample">Shader Showcase · Downloadable</span>
+              <button class="video-facade" type="button" data-youtube-id="TMGDfLCtDIo" aria-label="Play World Changing Shader showcase video">
+                <img src="https://i.ytimg.com/vi/TMGDfLCtDIo/hqdefault.jpg" alt="World Changing Shader video thumbnail" loading="lazy" />
+                <span class="video-play-btn" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Technical Art · VFX</span>
+                <span>Unity URP · HLSL</span>
+              </div>
+              <h3>World Changing Shader</h3>
+              <p class="project-desc">
+                Dynamic environment-altering effect triggered by player interaction, combining vertex displacement, stencil &amp; material overrides, and depth-aware masking with ground-clipping fixes.
+              </p>
+              <div class="chip-row">
+                <span class="chip">Custom HLSL</span>
+                <span class="chip">Stencil &amp; Depth Mask</span>
+                <span class="chip">Displacement</span>
+                <span class="chip">URP</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-secondary btn-sm" href="https://aryan001021.itch.io/world-change-effect" target="_blank" rel="noopener noreferrer">Download Demo (itch.io)</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 1: 2D Platformer -->
+          <article class="project-card reveal" data-category="samples">
+            <div class="project-media">
+              <span class="media-badge badge-sample">Udemy Course Build</span>
+              <button class="video-facade" type="button" data-youtube-id="U3yIVLvv4TU" aria-label="Play 2D Platformer showcase video">
+                <img src="https://i.ytimg.com/vi/U3yIVLvv4TU/hqdefault.jpg" alt="2D Platformer video thumbnail" loading="lazy" />
+                <span class="video-play-btn" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Udemy Course Project</span>
+                <span>Unity 2D · C#</span>
+              </div>
+              <h3>2D Platformer</h3>
+              <p class="project-desc">
+                Built through a Udemy Unity 2D course to practice finite state machines for player and enemy AI, SOLID/OOP architecture, and modular inventory, skill tree, and enemy drop systems.
+              </p>
+              <div class="chip-row">
+                <span class="chip">Udemy Course</span>
+                <span class="chip">Finite State Machine</span>
+                <span class="chip">SOLID / OOP</span>
+                <span class="chip">Skill Tree &amp; Inventory</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 2: Kitchen Rush -->
+          <article class="project-card reveal" data-category="samples">
+            <div class="project-media">
+              <span class="media-badge badge-sample">Code Monkey Course Build</span>
+              <button class="video-facade" type="button" data-youtube-id="a6ZOTk5M47g" aria-label="Play Kitchen Rush showcase video">
+                <img src="https://i.ytimg.com/vi/a6ZOTk5M47g/hqdefault.jpg" alt="Kitchen Rush video thumbnail" loading="lazy" />
+                <span class="video-play-btn" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Code Monkey Course Project</span>
+                <span>Unity 3D · ScriptableObjects</span>
+              </div>
+              <h3>Kitchen Rush</h3>
+              <p class="project-desc">
+                Built following Code Monkey’s Unity architecture course, focusing on ScriptableObject-driven gameplay loops, dynamic object instantiation, custom surface shaders, and post-processing bloom.
+              </p>
+              <div class="chip-row">
+                <span class="chip">Code Monkey Course</span>
+                <span class="chip">ScriptableObjects</span>
+                <span class="chip">Custom Shaders</span>
+                <span class="chip">Post-Processing</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 3: 2D Dungeon Crawler -->
+          <article class="project-card reveal" data-category="samples">
+            <div class="project-media">
+              <span class="media-badge badge-sample">Coursera Course Build</span>
+              <button class="video-facade" type="button" data-youtube-id="1WoLhLCL8E0" aria-label="Play 2D Dungeon Crawler showcase video">
+                <img src="https://i.ytimg.com/vi/1WoLhLCL8E0/hqdefault.jpg" alt="2D Dungeon Crawler video thumbnail" loading="lazy" />
+                <span class="video-play-btn" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Coursera Course Project</span>
+                <span>Unity 2D · JSON</span>
+              </div>
+              <h3>2D Dungeon Crawler</h3>
+              <p class="project-desc">
+                Built during a Coursera game development course, implementing interactive object systems, ScriptableObject data containers, and a persistent JSON save/load system.
+              </p>
+              <div class="chip-row">
+                <span class="chip">Coursera Course</span>
+                <span class="chip">Interactive Systems</span>
+                <span class="chip">ScriptableObjects</span>
+                <span class="chip">JSON Save System</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">03 / Career</span>
+            <h2>Experience &amp; Education</h2>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="./Resume 2026.pdf" download>Download Full Resume (PDF)</a>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-top">
+              <h3>Game Developer — Misha Infotech (GameGameGames Studio)</h3>
+              <span class="timeline-date">Nov 2025 – Present</span>
+            </div>
+            <div class="timeline-org">Game Studio · Steam Releases</div>
+            <ul class="timeline-list">
+              <li>Shipped <strong>Cats and Sushi</strong> on Steam (Sep 2026), handling gameplay programming, 3D art, and level design.</li>
+              <li>Created and published <strong>Isle Mortalis</strong> on Steam as solo creator across game design, custom shaders, art, programming, level design, and Steam store page creation.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-top">
+              <h3>Game Developer — MaAvatar</h3>
+              <span class="timeline-date">Dec 2023 – Nov 2025</span>
+            </div>
+            <div class="timeline-org">Noida, Uttar Pradesh · 3D Dating Metaverse</div>
+            <ul class="timeline-list">
+              <li>Built the 3D metaverse from scratch, architecting core gameplay logic, structured pipelines, and custom behavior scripts.</li>
+              <li>Implemented <strong>Photon Fusion 2</strong> multiplayer networking and optimized scene/runtime performance to hit a steady <strong>60 FPS</strong>.</li>
+              <li>Created custom Ocean shaders and VFX, integrated identical-face avatar generation tech, and built interactive vehicles &amp; minigames (ATV, Boat, Jetski).</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-top">
+              <h3>Game Developer — All Friends Studio</h3>
+              <span class="timeline-date">Feb 2023 – Jul 2023</span>
+            </div>
+            <div class="timeline-org">Gurgaon, Haryana · Still Alive (2D Platformer)</div>
+            <ul class="timeline-list">
+              <li>Developed core gameplay logic and custom behavior scripts from scratch for the 2D platformer <em>Still Alive</em>.</li>
+              <li>Applied object pooling and procedural generation techniques to keep 2D runtime performance scalable.</li>
+              <li>Integrated <strong>Socket.IO</strong> and HTTP client-server communication, contributed to level design, and collaborated on UI/UX implementation.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="education-card reveal">
+          <div>
+            <h3>B.Tech in Computer Science Engineering — Maharshi Dayanand University</h3>
+            <p>Jhajjar, Haryana · Coursework in Data Structures, OOP, SOLID Principles, Shader Graph, HLSL, Netcode, Photon Fusion 2, FMOD &amp; Blender 3D</p>
+          </div>
+          <span class="timeline-date">Aug 2021 – Aug 2025</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">04 / Stack</span>
+            <h2>Technical Skills &amp; Architecture</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h3>Engine, Rendering &amp; Shaders</h3>
+            <p>Real-time rendering pipelines, custom shaders, lighting, and 60 FPS optimization.</p>
+            <div class="chip-row">
+              <span class="chip">Unity (2D &amp; 3D)</span>
+              <span class="chip">URP</span>
+              <span class="chip">HLSL</span>
+              <span class="chip">Shader Graph</span>
+              <span class="chip">Post-Processing</span>
+              <span class="chip">Particle Systems</span>
+              <span class="chip">Cinemachine</span>
+              <span class="chip">Timeline</span>
+              <span class="chip">ProBuilder</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Programming &amp; Design Patterns</h3>
+            <p>Maintainable, modular gameplay systems built on proven software architecture.</p>
+            <div class="chip-row">
+              <span class="chip">C#</span>
+              <span class="chip">SOLID</span>
+              <span class="chip">State Machine</span>
+              <span class="chip">Factory &amp; Builder</span>
+              <span class="chip">Observer</span>
+              <span class="chip">Strategy &amp; Command</span>
+              <span class="chip">Decorator</span>
+              <span class="chip">Object Pooling</span>
+              <span class="chip">ScriptableObjects</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Multiplayer, AI &amp; Backend</h3>
+            <p>Synchronized multiplayer worlds, client-server protocols, and responsive NPC AI.</p>
+            <div class="chip-row">
+              <span class="chip">Photon Fusion 2</span>
+              <span class="chip">Netcode for GameObjects</span>
+              <span class="chip">Socket.IO</span>
+              <span class="chip">HTTP Client-Server</span>
+              <span class="chip">Behavior Trees</span>
+              <span class="chip">NavMesh</span>
+              <span class="chip">Node.js</span>
+              <span class="chip">Python</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>3D Art, Audio &amp; Generative AI</h3>
+            <p>Cross-disciplinary production tools for modeling, spatial audio, and rapid ideation.</p>
+            <div class="chip-row">
+              <span class="chip">Blender 3D</span>
+              <span class="chip">Level Design</span>
+              <span class="chip">FMOD</span>
+              <span class="chip">New Input System</span>
+              <span class="chip">VS Code / Visual Studio</span>
+              <span class="chip">Stable Diffusion</span>
+              <span class="chip">LLM Workflows</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div>
+            <span class="section-eyebrow">05 / Connect</span>
+            <h2>Let’s Build Something Playable</h2>
+            <p>Open to discussing game engineering, custom shaders, Unity architecture, or full-stack game production.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:aryanbhegal90@mail.com">Email Me</a>
+            <button class="btn btn-secondary" type="button" id="copy-email-btn" data-email="aryanbhegal90@mail.com">Copy Email</button>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/aryan-singh-90193a24a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <a href="mailto:aryanbhegal90@mail.com">aryanbhegal90@mail.com</a> •
-    <a href="https://www.linkedin.com/in/aryan-singh-90193a24a/" target="_blank">LinkedIn</a> •
-    <a href="https://github.com/Aryan001021/" target="_blank">GitHub</a> •
-    <a href="https://youtube.com/playlist?list=PLomX_KPKlf1rGFvfTVVhuEoPYg-iWzCqq&si=RK7__zmUklGKY5vC" target="_blank">YouTube Playlist</a>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Aryan · Game Developer, Game Designer &amp; Technical Artist</span>
+      <div class="footer-links">
+        <a href="mailto:aryanbhegal90@mail.com">aryanbhegal90@mail.com</a>
+        <a href="https://github.com/Aryan001021/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/aryan-singh-90193a24a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://youtube.com/playlist?list=PLomX_KPKlf1rGFvfTVVhuEoPYg-iWzCqq&amp;si=RK7__zmUklGKY5vC" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="./demos.html">Live Demos</a>
+      </div>
+    </div>
   </footer>
+
+  <!-- Interactive WebGL Demo Modal -->
+  <div class="demo-modal" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="demo-modal-title" hidden>
+    <div class="demo-dialog">
+      <div class="demo-dialog-bar">
+        <div class="demo-dialog-title">
+          <span class="media-badge badge-webgl" style="position:static;">WebGL</span>
+          <span id="demo-modal-title">Live Demo</span>
+        </div>
+        <div class="demo-dialog-controls">
+          <a class="btn btn-secondary btn-sm" id="demo-modal-itch" href="#" target="_blank" rel="noopener noreferrer">Open on itch.io</a>
+          <button class="btn btn-ghost btn-sm" type="button" id="demo-modal-fullscreen">Fullscreen</button>
+          <button class="btn btn-primary btn-sm" type="button" id="demo-modal-close">Close</button>
+        </div>
+      </div>
+      <div class="demo-stage" id="demo-modal-stage"></div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
 </body>
 </html>

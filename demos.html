@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live WebGL Demos — Aryan | Game Developer Portfolio</title>
+  <meta name="description" content="Play Aryan's interactive Unity WebGL demos directly in the browser: Advance Character Controller and Procedural Skybox." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <nav class="site-nav" aria-label="Primary Navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark">A</span>
+        <span>Aryan</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" id="nav-toggle">
+        <span>Menu</span>
+      </button>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="./index.html#about">About</a></li>
+        <li><a href="./index.html#projects">Projects</a></li>
+        <li><a href="./index.html#experience">Experience</a></li>
+        <li><a href="./index.html#skills">Skills</a></li>
+        <li><a href="./index.html#contact">Contact</a></li>
+        <li><a href="./demos.html" class="nav-pill-cta active">Live Demos</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section style="padding-top: 3rem;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Interactive Arcade · Unity WebGL</span>
+            <h1>Playable Browser Demos</h1>
+            <p class="section-subtitle">
+              Run <strong>Advance Character Controller</strong> and <strong>Procedural Skybox</strong> natively in your browser below, or preview <strong>World Changing Shader</strong> (desktop build due to stencil buffer usage).
+            </p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="./index.html#projects">&larr; Back to Portfolio</a>
+        </div>
+
+        <div class="demo-switcher" role="tablist" aria-label="Select Demo">
+          <button
+            class="demo-tab active"
+            type="button"
+            data-arcade-demo="character-controller"
+            data-title="Advance Character Controller"
+            data-desc="Reusable 3D locomotion state machine supporting root motion, physics interaction, and Top-Down / Third-Person / First-Person camera modes."
+            data-url="./demos/character-controller/index.html"
+            data-youtube="3dtwM_pntKc"
+            data-itch="https://aryan001021.itch.io/advance-character-controller"
+            data-cta="Open on itch.io"
+          >
+            <strong>Advance Character Controller</strong>
+            <span>Unity 3D · Playable WebGL</span>
+          </button>
+
+          <button
+            class="demo-tab"
+            type="button"
+            data-arcade-demo="procedural-skybox"
+            data-title="Procedural Skybox"
+            data-desc="Real-time day-night cycle shader with cylindrical projected layered RGB cloud bands, dynamic sun/moon, and stylized atmospheric gradient blending."
+            data-url="./demos/procedural-skybox/index.html"
+            data-youtube="M8VJJUeYdic"
+            data-itch="https://aryan001021.itch.io/skybox-shader"
+            data-cta="Open on itch.io"
+          >
+            <strong>Procedural Skybox</strong>
+            <span>Unity URP · Playable WebGL</span>
+          </button>
+
+          <button
+            class="demo-tab"
+            type="button"
+            data-arcade-demo="world-change-effect"
+            data-title="World Changing Shader"
+            data-desc="Dynamic world-altering effect triggered by player interaction, combining vertex displacement, stencil &amp; material overrides, and depth-aware masking (desktop build)."
+            data-url="https://www.youtube-nocookie.com/embed/TMGDfLCtDIo?rel=0"
+            data-itch="https://aryan001021.itch.io/world-change-effect"
+            data-cta="Download Build on itch.io (37 MB)"
+          >
+            <strong>World Changing Shader</strong>
+            <span>Video Showcase · Desktop Build</span>
+          </button>
+        </div>
+
+        <div class="demo-shell">
+          <div class="demo-stage" id="arcade-stage"></div>
+
+          <div class="demo-shell-meta">
+            <div>
+              <h2 id="arcade-title" style="margin:0; font-size:1.25rem;">Advance Character Controller</h2>
+              <p id="arcade-desc">Reusable 3D locomotion state machine supporting root motion, physics interaction, and Top-Down / Third-Person / First-Person camera modes.</p>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary btn-sm" type="button" id="arcade-fullscreen">Fullscreen</button>
+              <a class="btn btn-secondary btn-sm" id="arcade-itch" href="https://aryan001021.itch.io/advance-character-controller" target="_blank" rel="noopener noreferrer">Open on itch.io</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Aryan · Game Developer, Game Designer &amp; Technical Artist</span>
+      <div class="footer-links">
+        <a href="./index.html">Portfolio Home</a>
+        <a href="https://github.com/Aryan001021/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/aryan-singh-90193a24a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

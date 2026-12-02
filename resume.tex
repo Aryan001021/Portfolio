@@ -1,0 +1,245 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+%----------FONT OPTIONS----------
+\usepackage[sfdefault]{FiraSans}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\pdfgentounicode=1
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Aryan} \\ \vspace{1pt}
+    Nangloi, Delhi \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ 9311069696 ~
+    \href{mailto:aryanbhegal90@mail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{aryanbhegal90@mail.com}} ~
+    \href{https://www.linkedin.com/in/aryan-singh-90193a24a/}{\raisebox{-0.2\height}\faLinkedin\ \underline{LinkedIn}} ~
+    \href{https://github.com/Aryan001021/}{\raisebox{-0.2\height}\faGitSquare\ \underline{GitHub}} ~
+    \href{https://aryan-gamedev-portfolio.netlify.app}{\raisebox{-0.2\height}\ \underline{Portfolio}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------EXPERIENCE-----------
+\vspace{1pt}
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Misha Infotech (GameGameGames Studio)}{Nov 2025 -- Present}
+      {Game Developer \& Game Designer}{Noida, India}
+      \resumeItemListStart
+        \resumeItem{Shipped \textbf{Cats and Sushi} on Steam (Sep 2026), handling gameplay programming, 3D art, and level design.}
+        \resumeItem{Created and published \textbf{Isle Mortalis} (Steam) as solo creator across game design, custom shaders, 3D/visual art, programming, level design, and Steam store page creation.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {MaAvatar}{Dec 2023 -- Nov 2025}
+      {Game Developer}{Noida, Uttar Pradesh}
+      \resumeItemListStart
+        \resumeItem{Worked on MaAvatar (3D Dating Metaverse) from scratch and built the core logic and structured pipeline for the metaverse.}
+        \resumeItem{Wrote custom scripts for each mechanism and behavior in the metaverse.}
+        \resumeItem{Integrated technologies to create avatars with identical facial features.}
+        \resumeItem{Implemented Photon Fusion 2 for real-time multiplayer.}
+        \resumeItem{Optimized the metaverse runtime to maintain a steady 60 FPS.}
+        \resumeItem{Created custom behaviors including vehicles (ATV, Boat, Jetski) and minigames.}
+        \resumeItem{Created custom Ocean shader and VFX for the metaverse.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {All Friends Studio}{February 2023 -- July 2023}
+      {Game Developer}{Gurgaon, Haryana}
+      \resumeItemListStart
+        \resumeItem{Worked on \emph{Still Alive} (2D platformer) from scratch and built the core game logic.}
+        \resumeItem{Wrote custom scripts for gameplay mechanics and enemy behaviors.}
+        \resumeItem{Implemented object pooling and procedural generation systems.}
+        \resumeItem{Built client-server communication using Socket.IO and HTTP request-response protocols.}
+        \resumeItem{Contributed to level design and collaborated with UI/UX designers on game UI.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{5pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Isle Mortalis} $|$ \emph{Unity 3D, C\#, Custom Shaders (Solo Dev)}}{Steam · Published}
+          \resumeItemListStart
+            \resumeItem{Dark fantasy turn-based RPG built solo end-to-end: game design, programming, shaders, art, level design, and Steam page.}
+            \resumeItem{Store: \href{https://store.steampowered.com/app/5367720/Isle_Mortalis/}{\underline{View on Steam}}}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Cats and Sushi} $|$ \emph{Unity 3D, C\#, 3D Art, Level Design}}{Steam · Sep 2026}
+          \resumeItemListStart
+            \resumeItem{Cozy cat sushi restaurant management game; authored gameplay programming, 3D art, and level design.}
+            \resumeItem{Store: \href{https://store.steampowered.com/app/4609190/Cats_and_Sushi/}{\underline{View on Steam}}}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{3D Character Controller} $|$ \emph{Unity 3D, C\#}}{ }
+          \resumeItemListStart
+            \resumeItem{Reusable hierarchical state machine built in C\# (Movement, Idle, Walking, Running, Sprinting, Stopping).}
+            \resumeItem{Supports Top-Down, Third-Person, and First-Person modes with root motion and physics-aware movement logic.}
+            \resumeItem{Video: \href{https://youtu.be/3dtwM_pntKc}{\underline{Watch Video}} $|$ Demo: \href{https://aryan001021.itch.io/advance-character-controller}{\underline{Play on itch.io}}}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Procedural Skybox} $|$ \emph{Unity URP, Shader Graph + HLSL}}{ }
+          \resumeItemListStart
+            \resumeItem{Real-time Day-Night Cycle with dynamic sun and moon, cylindrical cloud projection with layered RGB cloud types, and stylized day-phase gradients.}
+            \resumeItem{Video: \href{https://youtu.be/M8VJJUeYdic}{\underline{Watch Video}} $|$ Demo: \href{https://aryan001021.itch.io/skybox-shader}{\underline{Play on itch.io}}}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{World Changing Shader} $|$ \emph{Unity 3D, URP, HLSL}}{ }
+          \resumeItemListStart
+            \resumeItem{Geometry displacement and material override triggered by player interaction, with depth-aware masking and ground clipping fix.}
+            \resumeItem{Video: \href{https://youtu.be/TMGDfLCtDIo}{\underline{Watch Video}} $|$ Build: \href{https://aryan001021.itch.io/world-change-effect}{\underline{Download on itch.io}}}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Kitchen Rush} $|$ \emph{Unity 3D, C\# (Code Monkey Course Build)}}{ }
+          \resumeItemListStart
+            \resumeItem{ScriptableObject-driven gameplay systems, object instantiation, custom surface shaders, and post-processing bloom.}
+            \resumeItem{Video: \href{https://youtu.be/a6ZOTk5M47g}{\underline{Watch Video}}}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{2D Platformer} $|$ \emph{Unity 2D, C\# (Udemy Course Build)}}{ }
+          \resumeItemListStart
+            \resumeItem{Finite state machine for player and enemies using OOP/SOLID principles and modular inventory, skill tree, and drop systems.}
+            \resumeItem{Video: \href{https://youtu.be/U3yIVLvv4TU}{\underline{Watch Video}}}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{2D Dungeon Crawler} $|$ \emph{Unity 2D, C\# (Coursera Course Build)}}{ }
+          \resumeItemListStart
+            \resumeItem{Interactive object systems, ScriptableObject data architecture, and a persistent JSON save/load system.}
+            \resumeItem{Video: \href{https://youtu.be/1WoLhLCL8E0}{\underline{Watch Video}}}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+\vspace{5pt}
+
+\newpage
+%------RELEVANT COURSEWORK-------
+\section{Relevant Coursework}
+        \begin{multicols}{4}
+            \begin{itemize}[itemsep=-5pt, parsep=4pt]
+                \item\small Unity
+                \item Game Design
+                \item Shader Graph
+                \item Particle System
+                \item Optimization Techniques
+                \item C\#
+                \item HLSL
+                \item OOPS
+                \item Software Design Patterns
+                \item SOLID Principles
+                \item Enemy AI
+                \item Netcode for GameObjects
+                \item Photon Fusion 2
+                \item Prototyping
+                \item FMOD
+                \item Data Structures
+                \item Socket.IO
+                \item Blender 3D
+                \item Python Programming
+            \end{itemize}
+        \end{multicols}
+        \vspace*{2.0\multicolsep}
+\vspace{5pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C\#, High Level Shader Language (HLSL), Python, NodeJS}\vspace{4pt} \\
+     \textbf{Developer Tools}{: VS Code, Visual Studio}\vspace{4pt} \\
+     \textbf{Technologies/Frameworks/Software}{: Unity Engine, Blender 3D, SOLID Framework, Object Pooling}\vspace{4pt} \\
+     \textbf{Software Development Patterns}{: Singleton, Factory, Builder, State-Machine, Decorator, Observer, Strategy, Command}\vspace{4pt} \\
+     \textbf{Enemy A.I.}{: NavMesh, Behavior Trees}\vspace{4pt} \\
+     \textbf{Unity Packages}{: New Input System, Cinemachine, Timeline, URP, Shader Graph, Netcode for GameObjects, AI, Photon Fusion 2, FMOD, ProBuilder}\vspace{4pt}
+    }}
+ \end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Maharshi Dayanand University}{Aug 2021 -- Aug 2025}
+      {Bachelor of Technology in Computer Science Engineering}{Jhajjar, Haryana}
+  \resumeSubHeadingListEnd
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Deepanshu Public School}{2019 -- 2020}
+      {Class XII, CBSE}{Nangloi, Delhi}
+  \resumeSubHeadingListEnd
+\end{document}
